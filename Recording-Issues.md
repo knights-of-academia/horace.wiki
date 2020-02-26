@@ -1,0 +1,3 @@
+Is Horace appearing a bit under the weather? Head on over to our [Issue Tracker](https://github.com/Knights-Of-Academia/horace/issues) and see if it's been reported. If it has, add some details about your experience with the issue, and if it hasn't, go ahead and open a new issue. The more information about your issue, the more we can work with, so don't be afraid to get _detailed!_ 
+
+If you're the kind of person who wants to tackle the issue, check out Getting Started With Development. We'd love to have you on board.
