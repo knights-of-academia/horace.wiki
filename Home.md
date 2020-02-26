@@ -1,0 +1,1 @@
+So, you want to help out or use Horace? Great! Use this wiki as a guide to doing so. Navigate using the pages on the right sidebar. 
